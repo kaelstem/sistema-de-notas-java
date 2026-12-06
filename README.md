@@ -44,6 +44,5 @@ Armazenamento
 
 Os dados são armazenados temporariamente na memória durante a execução do programa. Ao encerrar o sistema, os dados cadastrados são perdidos.
 
-Autor
 
-Desenvolvido como projeto de aprendizagem em Engenharia de Software.
+
